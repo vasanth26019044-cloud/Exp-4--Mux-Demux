@@ -36,6 +36,8 @@ module demux1to2 (
     assign Y1 = S & D;
 endmodule
 
+   
+
 
 ```
 
@@ -87,6 +89,9 @@ module tb4;
         #10 $finish;
     end
 endmodule
+
+   
+      
 
 
 
@@ -156,8 +161,7 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
-<img width="1920" height="1080" alt="Screenshot 2026-11-23 212959" src="https://github.com/user-attachments/assets/e6129efb-ebe1-4289-81ab-2ba23718377e" />
-
+<img width="1920" height="1080" alt="Screenshot 2026-11-23 213011" src="https://github.com/user-attachments/assets/9cb0d847-a94d-4907-8e9f-d7a05f31c9aa" />
 
 ## Viva-Voce Questions
 
