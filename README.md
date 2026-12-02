@@ -86,7 +86,7 @@ module tb4;
  
         #10 $finish;
     end
-endmodule<img width="1920" height="1080" alt="Screenshot 2026-11-23 212959" src="https://github.com/user-attachments/assets/3f90f242-1d6f-48cc-9ed3-aa78123701a4" />
+endmodule
 
 
 
